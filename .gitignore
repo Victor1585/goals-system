@@ -1,0 +1,28 @@
+# Go
+backend/bin/
+backend/*.exe
+backend/*.db
+backend/goals.db
+*.test
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/playwright-report/
+frontend/test-results/
+
+# Env files
+.env
+*.env
+!**/.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
